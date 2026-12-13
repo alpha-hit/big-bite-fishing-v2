@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>BIG BITE! — Splash Fishing</title>
+<meta name="description" content="BIG BITE! Splash Fishing: a bright one-button arcade fishing game. Hold to cast, tap on the !, reel in 10 species including the legendary Crown Carp before sunset.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div class="logo">BIG&nbsp;BITE!<span>SPLASH FISHING</span></div>
+  <div class="stat"><label>COINS</label><strong id="coins">0</strong></div>
+  <div class="stat"><label>SUNSET IN</label><strong id="timer">2:00</strong></div>
+  <div class="stat"><label>IN BUCKET</label><strong id="bucket">0</strong></div>
+  <div class="goal">
+    <div id="goal-text">Goal 1200 coins</div>
+    <div class="goal-track"><div id="goal-fill"></div></div>
+    <div id="best"></div>
+  </div>
+  <div id="combo"></div>
+  <button id="mute-btn" type="button">SOUND ON</button>
+</header>
+
+<main id="stage">
+  <canvas id="sea" width="1280" height="720"></canvas>
+  <div id="hint">HOLD anywhere to charge your cast!</div>
+  <aside id="collection" aria-label="Fish collection log"></aside>
+  <div id="banner" aria-live="polite">
+    <div id="banner-fish"></div>
+    <div id="banner-title"></div>
+    <div id="banner-sub"></div>
+  </div>
+</main>
+
+<footer id="controls">
+  <div id="bait-bar" aria-label="Bait choices"></div>
+  <button id="big-button" type="button">HOLD TO CAST!</button>
+  <button id="rod-btn" type="button"></button>
+</footer>
+<p id="keys">SPACE / mouse / touch: hold = charge &amp; reel, release = cast &amp; ease off · tap on the <b>!</b> to hook · 1–4 bait · M mute · P pause · R new day</p>
+
+<script src="game.js"></script>
+</body>
+</html>
